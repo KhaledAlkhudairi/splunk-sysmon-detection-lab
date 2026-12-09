@@ -31,7 +31,7 @@ A cloud-hosted blue-team detection engineering and SOC triage lab built on Micro
 ## Screenshots
 
 ### Brute-Force Detection Query (`EventCode=4625`)
-![Brute-Force Detection](screenshots/bruteforce_detection.png)
+![Brute-Force Detection](screenshots/BruteForce_detection.png)
 
 ### Encoded PowerShell Detection Query (`Sysmon Event ID 1`)
 ![Encoded PowerShell Detection](screenshots/powershell_detection.png)
