@@ -1,0 +1,4 @@
+index=homelab sourcetype="WinEventLog:Security" EventCode=4625
+| bin _time span=5m
+| stats count AS failed_attempts values(Account_Name) AS targeted_accounts by _time, Source_Network_Address, host
+| where failed_attempts >= 10
